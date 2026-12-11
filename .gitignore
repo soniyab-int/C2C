@@ -22,3 +22,8 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Environment settings (keys stay on your laptop)
+.env
+.env.*
+!.env.example
